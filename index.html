@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penuel Chocolate | Bean to Bar Excellence from Uganda | Ugandan Chocolate</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Penuel Chocolate - Award-winning bean to bar chocolate from Uganda. Premium handcrafted Ugandan cocoa chocolate, Uganda's finest single origin chocolate. Authentic African chocolate from Uganda since 2018.">
+    <meta name="keywords" content="Uganda chocolate, Ugandan chocolate, Uganda cocoa, Ugandan cocoa chocolate, bean to bar chocolate Uganda, handcrafted chocolate Uganda, premium Uganda chocolate, African chocolate, Ugandan coffee alternatives, single origin chocolate Uganda, best chocolate Uganda">
+    <meta name="author" content="Penuel Chocolate">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#8B4513">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Penuel Chocolate | Bean to Bar Excellence from Uganda">
+    <meta property="og:description" content="Premium handcrafted bean to bar chocolate made from Uganda's finest cocoa beans. Authentic Ugandan chocolate since 2018.">
+    <meta property="og:image" content="images/penuel-hero.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://penuellchocolate.com">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Penuel Chocolate | Premium Uganda Chocolate">
+    <meta name="twitter:description" content="Bean to bar chocolate from Uganda's finest cocoa beans.">
+    <meta name="twitter:image" content="images/penuel-hero.jpg">
+    
+    <!-- Schema Markup for Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Penuel Chocolate",
+      "url": "https://penuellchocolate.com",
+      "logo": "img/logo.jpg",
+      "description": "Premium bean to bar chocolate from Uganda",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "UG"
+      },
+      "sameAs": ["https://www.facebook.com/penuellchocolate", "https://www.instagram.com/penuellchocolate"]
+    }
+    </script>
+    
+    <!-- Schema Markup for Product -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org/",
+      "@type": "Product",
+      "name": "Penuel Chocolate - Ugandan Bean to Bar Chocolate",
+      "description": "Premium handcrafted chocolate from Uganda's finest cocoa beans",
+      "brand": {
+        "@type": "Brand",
+        "name": "Penuel Chocolate"
+      },
+      "origin": {
+        "@type": "Place",
+        "name": "Uganda"
+      }
+    }
+    </script>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/logo.jpg">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+
+    <!-- ========== IMMERSIVE PRELOADER ========== -->
+    <div class="preloader" id="preloader" role="status" aria-live="polite">
+        <div class="preloader-content">
+            <div class="cocoa-bean" aria-hidden="true">
+                <div class="bean-half bean-left"></div>
+                <div class="bean-half bean-right"></div>
+            </div>
+            <h2 class="preloader-text">Crafting Excellence</h2>
+            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" aria-label="Penuel Chocolate Home">
+                <img src="img/logo.jpg" alt="Penuel Chocolate Logo" class="logo-img" width="50" height="50">
+                <span class="logo-text">Penuel Chocolate</span>
+            </a>
+            
+            <div class="nav-menu-wrapper">
+                <button class="nav-menu-close" id="navMenuClose" aria-label="Close navigation menu">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+                <ul class="nav-menu" id="navMenu" role="menubar">
+                    <li role="none"><a href="#home" class="nav-link active" role="menuitem">Home</a></li>
+                    <li role="none"><a href="#about" class="nav-link" role="menuitem">About Us</a></li>
+                    <li role="none"><a href="#story" class="nav-link" role="menuitem">Our Story</a></li>
+                    <li role="none"><a href="#products" class="nav-link" role="menuitem">Products</a></li>
+                    <li role="none"><a href="#testimonials" class="nav-link" role="menuitem">Reviews</a></li>
+                    <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="nav-actions">
+                <a href="https://wa.me/256755831247?text=Hello%20Penuel%20Chocolate!%20I'm%20interested%20in%20your%20products." 
+                   class="nav-btn" target="_blank" rel="noopener noreferrer" aria-label="Order via WhatsApp">
+                    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                    <span>Order Now</span>
+                </a>
+            </div>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home">
+        <div class="hero-bg" aria-hidden="true">
+            <div class="hero-overlay"></div>
+            <div class="floating-particles">
+                <span data-i="1"></span>
+                <span data-i="2"></span>
+                <span data-i="3"></span>
+                <span data-i="4"></span>
+                <span data-i="5"></span>
+                <span data-i="6"></span>
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text" data-aos="fade-right">
+                <div class="hero-badge" aria-label="Established since 2018">
+                    <i class="fas fa-award" aria-hidden="true"></i>
+                    <span>Since 2018 • Made in Uganda</span>
+                </div>
+                <h1 class="hero-title">
+                    Bean to Bar
+                    <span class="gradient-text">Excellence</span>
+                </h1>
+                <p class="hero-description">
+                    Penuel Chocolate is single origin handcrafted chocolate carefully made from 
+                    Uganda's cocoa beans sourced from local farmers.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">
+                        <span>Explore Products</span>
+                        <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a href="#story" class="btn btn-outline">
+                        <span>Our Story</span>
+                        <i class="fas fa-book-open" aria-hidden="true"></i>
+                    </a>
+                </div>
+                
+                <div class="hero-stats" aria-label="Company statistics">
+                    <div class="stat">
+                        <h3>7+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100%</h3>
+                        <p>Ugandan Cocoa</p>
+                    </div>
+                    <div class="stat">
+                        <h3>7+</h3>
+                        <p>Unique Products</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator" aria-hidden="true">
+            <div class="mouse"></div>
+            <p>Scroll to discover</p>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="about" id="about">
+        <div class="container">
+            <header class="section-header" data-aos="fade-up">
+                <span class="section-tag">About Us</span>
+                <h2 class="section-title">Handcrafted with <span class="gradient-text">Passion</span></h2>
+            </header>
+            
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <img src="img/about.jpg" alt="Chocolate Making Process" loading="lazy">
+                    <div class="about-badge" aria-label="100% Natural ingredients">
+                        <i class="fas fa-leaf" aria-hidden="true"></i>
+                        <span>100% Natural</span>
+                    </div>
+                </div>
+                
+                <div class="about-text" data-aos="fade-left">
+                    <p class="lead">
+                        Penuel Chocolate is single origin handcrafted chocolate carefully made from 
+                        Uganda's cocoa beans sourced from local farmers.
+                    </p>
+                    <p>
+                        We are passionate Ugandan youth determined to make a positive impact in our society 
+                        through chocolate production as a conduit for development and a tool to bridge the 
+                        economic gap among Ugandans.
+                    </p>
+                    
+                    <div class="features-grid">
+                        <article class="feature-box">
+                            <i class="fas fa-handshake" aria-hidden="true"></i>
+                            <h4>Fair Trade</h4>
+                            <p>Supporting local farmers</p>
+                        </article>
+                        <article class="feature-box">
+                            <i class="fas fa-seedling" aria-hidden="true"></i>
+                            <h4>Sustainable</h4>
+                            <p>Eco-friendly practices</p>
+                        </article>
+                        <article class="feature-box">
+                            <i class="fas fa-heart" aria-hidden="true"></i>
+                            <h4>Handcrafted</h4>
+                            <p>Made with love</p>
+                        </article>
+                        <article class="feature-box">
+                            <i class="fas fa-users" aria-hidden="true"></i>
+                            <h4>Community</h4>
+                            <p>Empowering youth</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== OUR STORY SECTION ========== -->
+    <section class="story" id="story">
+        <div class="story-bg" aria-hidden="true"></div>
+        <div class="container">
+            <header class="section-header light" data-aos="fade-up">
+                <span class="section-tag">Our Journey</span>
+                <h2 class="section-title">The <span class="gradient-text">Penuel</span> Story</h2>
+            </header>
+            
+            <div class="timeline" role="list">
+                <article class="timeline-item" data-aos="fade-right" role="listitem">
+                    <div class="timeline-icon" aria-hidden="true">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>The Beginning</h3>
+                        <p>
+                            Our company was founded after spotting a gap in the Ugandan market that was dominated by imported chocolate products, after thorough research Penuel Chocolate was born as a Ugandan chocolate brand with a goal to bring out the best in Uganda's cocoa beans.
+                        </p>
+                    </div>
+                </article>
+                
+                <article class="timeline-item" data-aos="fade-left" role="listitem">
+                    <div class="timeline-icon" aria-hidden="true">
+                        <i class="fas fa-fist-raised"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Focus and Resilience</h3>
+                        <p>
+                            The word Penuel means <strong>"Face of God"</strong> originating from the biblical story where Jacob wrestled with an angel and saw God face-to-face at that location, we understood that the task was not easy to change the status quo in Uganda and it required determination, resilience, focus and fighting hard with all our strength to make a recognisable impact in our society.
+                        </p>
+                    </div>
+                </article>
+                
+                <article class="timeline-item" data-aos="fade-right" role="listitem">
+                    <div class="timeline-icon" aria-hidden="true">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Local Sourcing</h3>
+                        <p>
+                            Best chocolate comes from best cocoa beans.
+                            We source our cocoa from specific regions of Uganda that have a suitable climate and fertile soils that favour the best yield of quality cocoa, our direct collaboration with farmers ensures best farming practises that improves the quality of cocoa beans used in our chocolate production.
+                        </p>
+                    </div>
+                </article>
+                
+                <article class="timeline-item" data-aos="fade-right" role="listitem">
+                    <div class="timeline-icon" aria-hidden="true">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Educating Palates</h3>
+                        <p>
+                            Many people in Africa have misunderstood chocolate because the market hasn't offered enough options. We explore the different varieties of chocolate from Dark chocolate spectrum, Milk chocolate spectrum, chocolates with inclusions like nuts, dried fruits, herbs and banana chips, drinking chocolate and chocolate spreads.
+                        </p>
+                    </div>
+                </article>
+                
+                <article class="timeline-item" data-aos="fade-left" role="listitem">
+                    <div class="timeline-icon" aria-hidden="true">
+                        <i class="fas fa-globe-africa"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Our Vision</h3>
+                        <p>
+                            To build a global chocolate empire that is a pillar to sustainable development 
+                            through fair trade, biodiversity, job opportunities, and promoting gender-based 
+                            equality in the community.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRODUCTS SECTION ========== -->
+    <section class="products" id="products">
+        <div class="container">
+            <header class="section-header" data-aos="fade-up">
+                <span class="section-tag">Our Collection</span>
+                <h2 class="section-title">Chocolate <span class="gradient-text">Varieties</span></h2>
+                <p class="section-description">
+                    Made with ingredients commonly consumed in the day-to-day lives of local people
+                </p>
+            </header>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <article class="product-card" data-aos="zoom-in" data-aos-delay="100">
+                    <span class="product-badge">Best Seller</span>
+                    <div class="product-image">
+                        <img src="img/milk.jpg" alt="Milk Chocolate 40%" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openQuickView('milk')" aria-label="Quick view milk chocolate">
+                                <i class="fas fa-eye" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Milk Chocolate</h3>
+                        <p class="product-cocoa">40% Cocoa</p>
+                        <p class="product-desc">Milk chocolate with tender sweetness that slowly melts to unleash a rich creamy chocolate taste.</p>
+                        <button class="btn-order" onclick="orderProduct('Milk Chocolate 40%')" aria-label="Order Milk Chocolate">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            <span>Order Now</span>
+                        </button>
+                    </div>
+                </article>
+                
+                <!-- Product 2 -->
+                <article class="product-card featured" data-aos="zoom-in" data-aos-delay="200">
+                    <span class="product-badge premium">Premium</span>
+                    <div class="product-image">
+                        <img src="img/4.jpg" alt="Dark Chocolate 77%" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openQuickView('dark77')" aria-label="Quick view dark chocolate 77%">
+                                <i class="fas fa-eye" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Dark Chocolate</h3>
+                        <p class="product-cocoa">77% Cocoa</p>
+                        <p class="product-desc">Dark bitter chocolate with intense natural cocoa flavour.</p>
+                        <button class="btn-order" onclick="orderProduct('Dark Chocolate 77%')" aria-label="Order Dark Chocolate 77%">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            <span>Order Now</span>
+                        </button>
+                    </div>
+                </article>
+                
+                <!-- Product 3 -->
+                <article class="product-card" data-aos="zoom-in" data-aos-delay="300">
+                    <span class="product-badge">Popular</span>
+                    <div class="product-image">
+                        <img src="img/one.jpg" alt="Dark Chocolate 60%" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openQuickView('dark60')" aria-label="Quick view dark chocolate 60%">
+                                <i class="fas fa-eye" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Dark Chocolate</h3>
+                        <p class="product-cocoa">60% Cocoa</p>
+                        <p class="product-desc">The perfect blend of Ugandan cocoa and sugar that gives you a robust flavour, rich bodied mild bitter chocolate.</p>
+                        <button class="btn-order" onclick="orderProduct('Dark Chocolate 60%')" aria-label="Order Dark Chocolate 60%">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            <span>Order Now</span>
+                        </button>
+                    </div>
+                </article>
+                
+                <!-- Product 4 -->
+                <article class="product-card" data-aos="zoom-in" data-aos-delay="100">
+                    <span class="product-badge">New</span>
+                    <div class="product-image">
+                        <img src="img/five.jpg" alt="Dark Chocolate with Almond" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openQuickView('almond')" aria-label="Quick view dark chocolate with almond">
+                                <i class="fas fa-eye" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Dark Chocolate with Almond</h3>
+                        <p class="product-cocoa">50% Cocoa + Almonds</p>
+                        <p class="product-desc">Semi-sweet chocolate with embedded roasted almonds nuts.</p>
+                        <button class="btn-order" onclick="orderProduct('Dark Chocolate 50% with Almond')" aria-label="Order Dark Chocolate with Almond">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            <span>Order Now</span>
+                        </button>
+                    </div>
+                </article>
+                
+                <!-- Product 5 -->
+                <article class="product-card" data-aos="zoom-in" data-aos-delay="200">
+                    <span class="product-badge">Healthy</span>
+                    <div class="product-image">
+                        <img src="img/three.jpg" alt="Dark Chocolate with Moringa" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openQuickView('moringa')" aria-label="Quick view dark chocolate with moringa">
+                                <i class="fas fa-eye" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Dark Chocolate with Moringa</h3>
+                        <p class="product-cocoa">50% Cocoa + Moringa</p>
+                        <p class="product-desc">Semi-sweet chocolate sprinkled with natural moringa powder.</p>
+                        <button class="btn-order" onclick="orderProduct('Dark Chocolate 50% with Moringa')" aria-label="Order Dark Chocolate with Moringa">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            <span>Order Now</span>
+                        </button>
+                    </div>
+                </article>
+                
+                <!-- Product 6 -->
+                <article class="product-card" data-aos="zoom-in" data-aos-delay="300">
+                    <span class="product-badge">Nutty</span>
+                    <div class="product-image">
+                        <img src="img/two.jpg" alt="Dark Chocolate with Sesame" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openQuickView('sesame')" aria-label="Quick view dark chocolate with sesame">
+                                <i class="fas fa-eye" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Dark Chocolate with Sesame</h3>
+                        <p class="product-cocoa">50% Cocoa + Sesame</p>
+                        <p class="product-desc">Semi-sweet chocolate with roasted sesame (simsim)</p>
+                        <button class="btn-order" onclick="orderProduct('Dark Chocolate 50% with Sesame')" aria-label="Order Dark Chocolate with Sesame">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            <span>Order Now</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 7 -->
+                <article class="product-card" data-aos="zoom-in" data-aos-delay="300">
+                    <span class="product-badge">Lovely</span>
+                    <div class="product-image">
+                        <img src="img/coffee.jpg" alt="Dark Chocolate with Coffee" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openQuickView('coffee')" aria-label="Quick view dark chocolate with coffee">
+                                <i class="fas fa-eye" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Dark Chocolate with Coffee</h3>
+                        <p class="product-cocoa">Chocolate Spread</p>
+                        <p class="product-desc">Chocolate and nut spread..</p>
+                        <button class="btn-order" onclick="orderProduct('Siiga Chocolate Spread')" aria-label="Order Dark Chocolate with Coffee">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            <span>Order Now</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 8 -->
+                <article class="product-card" data-aos="zoom-in" data-aos-delay="100">
+                    <span class="product-badge">Signature</span>
+                    <div class="product-image">
+                        <img src="img/banana (2).jpg" alt="Banana Chocolate" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openQuickView('banana')" aria-label="Quick view banana chocolate">
+                                <i class="fas fa-eye" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Banana Chocolate</h3>
+                        <p class="product-cocoa">With Banana gonja (sweet plantain) Chips</p>
+                        <p class="product-desc">Crunchy gonja (sweet plantain) chips coated with sweet chocolate.</p>
+                        <button class="btn-order" onclick="orderProduct('Banana Chocolate')" aria-label="Order Banana Chocolate">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            <span>Order Now</span>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 9 -->
+                <article class="product-card" data-aos="zoom-in" data-aos-delay="300">
+                    <span class="product-badge">Stickly</span>
+                    <div class="product-image">
+                        <img src="img/paste.jpg" alt="Siiga Chocolate Spread" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openQuickView('Siiga')" aria-label="Quick view Siiga chocolate spread">
+                                <i class="fas fa-eye" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Siiga Chocolate Spread</h3>
+                        <p class="product-cocoa">Chocolate Spread</p>
+                        <p class="product-desc">Chocolate and nut spread..</p>
+                        <button class="btn-order" onclick="orderProduct('Siiga Chocolate Spread')" aria-label="Order Siiga Chocolate Spread">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                            <span>Order Now</span>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS SECTION ========== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <header class="section-header" data-aos="fade-up">
+                <span class="section-tag">What Customers Say</span>
+                <h2 class="section-title">Customer <span class="gradient-text">Testimonials</span></h2>
+            </header>
+            
+            <div class="testimonials-grid">
+                <article class="testimonial-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars" role="img">
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                    </div>
+                    <p class="testimonial-text">"Just opened a few bars to try with friends and it's such good chocolate and I'm wishing we would have purchased more."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" aria-hidden="true">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Rachel Y</h4>
+                            <p>Chocolate Lover</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="testimonial-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars" role="img">
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                    </div>
+                    <p class="testimonial-text">"The packaging is so thoughtfully done and the chocolate melts perfectly on your tongue. Every bite feels like a celebration of Ugandan craftsmanship!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" aria-hidden="true">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Michael O</h4>
+                            <p>Premium Chocolate Connoisseur</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="testimonial-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars" role="img">
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                    </div>
+                    <p class="testimonial-text">"(Translated by Google) Received as a travel souvenir and totally thrilled 👍👍👍👍. One of the best chocolates I've ever tasted 🔝 (Original) Als Reisemitbringsel erhalten und total begeistert 👍👍👍👍. Eine der besten Schokoladen die ich jemals probieren durfte 🔝"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" aria-hidden="true">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Regina S</h4>
+                            <p>International Customer</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <header class="section-header" data-aos="fade-up">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Contact <span class="gradient-text">Us</span></h2>
+            </header>
+            
+            <div class="contact-content">
+                <aside class="contact-info" data-aos="fade-right">
+                    <article class="info-card">
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                        <h3>Visit Us</h3>
+                        <p>Ndibalekera Road, Nabulagala<br>Rubaga Division, Kampala</p>
+                        <p class="appointment-note"><i class="fas fa-calendar-alt" aria-hidden="true"></i> Book appointment with us three days in advance, visits are possible only on Saturday.</p>
+                    </article>
+                    
+                    <article class="info-card">
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                        <h3>Call Us</h3>
+                        <p><a href="tel:+256773274052">+256 773 274 052</a></p>
+                    </article>
+                    
+                    <article class="info-card">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        <h3>WhatsApp</h3>
+                        <p><a href="https://wa.me/256755831247" target="_blank" rel="noopener noreferrer">+256 755 831 247</a></p>
+                    </article>
+                    
+                    <article class="info-card">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <h3>Email</h3>
+                        <p><a href="mailto:penuelproducts@gmail.com">penuelproducts@gmail.com</a></p>
+                    </article>
+                </aside>
+                
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <!-- Form Message Alert -->
+                        <div class="form-alert" id="formAlert" role="alert" aria-live="polite"></div>
+                        
+                        <!-- Name Field -->
+                        <div class="form-group">
+                            <label for="name" class="form-label">Your Name *</label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                placeholder="Enter your full name" 
+                                required 
+                                aria-required="true"
+                                aria-describedby="nameError"
+                                autocomplete="name">
+                            <span class="form-error" id="nameError" role="alert"></span>
+                        </div>
+                        
+                        <!-- Email Field -->
+                        <div class="form-group">
+                            <label for="email" class="form-label">Your Email *</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                placeholder="Enter your email address" 
+                                required 
+                                aria-required="true"
+                                aria-describedby="emailError"
+                                autocomplete="email">
+                            <span class="form-error" id="emailError" role="alert"></span>
+                        </div>
+                        
+                        <!-- Message Field -->
+                        <div class="form-group">
+                            <div class="form-label-row">
+                                <label for="message" class="form-label">Your Message *</label>
+                                <span class="char-counter" aria-live="polite"><span id="charCount">0</span>/500</span>
+                            </div>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                placeholder="Tell us how we can help you..." 
+                                rows="5" 
+                                maxlength="500" 
+                                required 
+                                aria-required="true"
+                                aria-describedby="messageError"></textarea>
+                            <span class="form-error" id="messageError" role="alert"></span>
+                        </div>
+                        
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn btn-primary" id="submitBtn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col footer-col-brand">
+                    <h3>
+                        <img src="img/logo.jpg" alt="Penuel Logo" class="footer-logo" width="40" height="40">
+                        Penuel Chocolate
+                    </h3>
+                    <p>Bean to bar excellence from Uganda. Handcrafted chocolate made with passion and purpose.</p>
+                    <nav class="social-links" aria-label="Social media links">
+                        <a href="#" aria-label="Follow us on Facebook" class="social-link">
+                            <i class="fab fa-facebook-f" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" aria-label="Follow us on Instagram" class="social-link">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" aria-label="Follow us on Twitter" class="social-link">
+                            <i class="fab fa-twitter" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" aria-label="Connect on LinkedIn" class="social-link">
+                            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                        </a>
+                    </nav>
+                </div>
+                
+                <nav class="footer-col" aria-label="Quick links">
+                    <h4><i class="fas fa-link" aria-hidden="true"></i> Quick Links</h4>
+                    <ul>
+                        <li><a href="#about"><span class="link-icon" aria-hidden="true">→</span>About Us</a></li>
+                        <li><a href="#story"><span class="link-icon" aria-hidden="true">→</span>Our Story</a></li>
+                        <li><a href="#products"><span class="link-icon" aria-hidden="true">→</span>Products</a></li>
+                        <li><a href="#contact"><span class="link-icon" aria-hidden="true">→</span>Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <nav class="footer-col" aria-label="Product links">
+                    <h4><i class="fas fa-box" aria-hidden="true"></i> Products</h4>
+                    <ul>
+                        <li><a href="#products"><span class="link-icon" aria-hidden="true">→</span>Milk Chocolate</a></li>
+                        <li><a href="#products"><span class="link-icon" aria-hidden="true">→</span>Dark Chocolate</a></li>
+                        <li><a href="#products"><span class="link-icon" aria-hidden="true">→</span>Specialty Bars</a></li>
+                        <li><a href="#products"><span class="link-icon" aria-hidden="true">→</span>View All</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer-col" aria-label="Information links">
+                    <h4><i class="fas fa-info-circle" aria-hidden="true"></i> About</h4>
+                    <ul>
+                        <li><a href="#"><span class="link-icon" aria-hidden="true">→</span>Blog</a></li>
+                        <li><a href="#"><span class="link-icon" aria-hidden="true">→</span>Privacy Policy</a></li>
+                        <li><a href="#"><span class="link-icon" aria-hidden="true">→</span>Terms & Conditions</a></li>
+                        <li><a href="#"><span class="link-icon" aria-hidden="true">→</span>Careers</a></li>
+                    </ul>
+                </nav>
+            </div>
+            
+            <div class="footer-divider" aria-hidden="true"></div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Penuel Chocolate. All rights reserved.</p>
+                <p class="footer-credit">Powered by <a href="https://wa.me/256706100796?text=Hello%20Art%20Technologies%20Uganda!" target="_blank" rel="noopener noreferrer" class="credit-link">Art Technologies Uganda</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/256755831247?text=Hello%20Penuel%20Chocolate!" 
+       class="whatsapp-float" 
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
